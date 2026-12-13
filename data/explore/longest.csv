@@ -1,0 +1,6 @@
+provider,title,impact,start,duration_h,source
+Crusoe,Storage accessibility issues in eu-iceland1-a,minor,2025-12-26 14:39:22+00:00,290.76716277777774,https://status.crusoecloud.com/api/v2/incidents.json
+CoreWeave,Service disruption affecting GPU nodes in US-EAST-15A,incident,2026-11-26 13:29:00+00:00,174.26666666666668,https://status.io/pages/incident/5e126e998f2f032e1f8f0f4b/6b08342c032bd50b9c017ea3
+Anthropic,Claude for Microsoft 365 add-in missing for some users,major,2026-11-24 00:10:40.012000+00:00,164.5792113888889,https://status.claude.com/api/v2/incidents.json
+Anthropic,Elevated errors on platform.claude.com,major,2026-10-07 13:25:04.155000+00:00,148.5833911111111,https://status.claude.com/api/v2/incidents.json
+Crusoe,VM Connectivity and Performance Degradation in the Iceland Region,minor,2025-10-30 00:46:46+00:00,139.00102833333332,https://status.crusoecloud.com/api/v2/incidents.json

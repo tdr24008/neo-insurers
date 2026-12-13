@@ -1,0 +1,5 @@
+provider,n_S,n_C,m,N_hat_chapman,capture_p,viable
+CoreWeave,5,0,0,5.0,1.0,False
+Crusoe,50,0,0,50.0,1.0,False
+Lambda,13,0,0,13.0,1.0,False
+RunPod,11,0,0,11.0,1.0,False

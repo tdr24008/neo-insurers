@@ -1,22 +1,25 @@
 """Pull GPU-cloud outage data into one table.
 
-Run:  pip install requests pandas feedparser
-      python get_data.py
-Output: data/raw/*          (raw responses, keep as fallback)
-        data/raw_csv/*.csv  (same raw data flattened to CSV, nested fields as JSON strings)
-        data/incidents.csv  (normalised: one row per incident)
-        data/daily_status.csv (Better Stack per-component daily downtime)
-        data/hn.csv         (crowd signal for capture-recapture)
+Run:  pip install -r requirements.txt
+      python pipeline/get_data.py
+Output: data/raw/*                   (raw responses, keep as fallback)
+        data/raw_csv/*.csv           (same raw data flattened to CSV, nested fields as JSON strings)
+        data/processed/incidents.csv (normalised: one row per incident)
+        data/processed/daily_status.csv (Better Stack per-component daily downtime)
+        data/processed/hn.csv        (crowd signal for capture-recapture)
 """
 import json, os, re, time
 from datetime import datetime, timezone
+from pathlib import Path
 
 import feedparser
 import pandas as pd
 import requests
 
-os.makedirs("data/raw", exist_ok=True)
-os.makedirs("data/raw_csv", exist_ok=True)
+ROOT = Path(__file__).resolve().parents[1]
+RAW, RAW_CSV, PROC = ROOT / "data" / "raw", ROOT / "data" / "raw_csv", ROOT / "data" / "processed"
+for _d in (RAW, RAW_CSV, PROC):
+    os.makedirs(_d, exist_ok=True)
 NOW = datetime.now(timezone.utc).isoformat(timespec="seconds")
 H = {"User-Agent": "outage-actuary-hackathon"}
 
@@ -45,7 +48,7 @@ rows = []
 
 
 def save(name, text):
-    with open(f"data/raw/{name}", "w", encoding="utf-8") as f:
+    with open(RAW / name, "w", encoding="utf-8") as f:
         f.write(text)
 
 
@@ -56,7 +59,7 @@ def save_csv(name, records):
         if df[c].map(lambda v: isinstance(v, (list, dict))).any():
             df[c] = df[c].map(lambda v: json.dumps(v, ensure_ascii=False)
                               if isinstance(v, (list, dict)) else v)
-    df.to_csv(f"data/raw_csv/{name}.csv", index=False, encoding="utf-8")
+    df.to_csv(RAW_CSV / f"{name}.csv", index=False, encoding="utf-8")
 
 
 def get(url):
@@ -173,7 +176,7 @@ for prov, url in BETTERSTACK.items():
     except Exception as e:
         print(f"FAIL {prov}: {e}")
 if daily:
-    pd.DataFrame(daily).to_csv("data/daily_status.csv", index=False)
+    pd.DataFrame(daily).to_csv(PROC / "daily_status.csv", index=False)
     save_csv("betterstack_daily_status", daily)
 
 df = pd.DataFrame(rows)
@@ -183,7 +186,7 @@ if not df.empty:
     df["duration_h"] = (df["end"] - df["start"]).dt.total_seconds() / 3600
     df["is_maintenance"] = (df["title"].str.contains("maint", case=False, na=False)
                             | df["impact"].astype(str).str.lower().eq("maintenance"))
-    df.to_csv("data/incidents.csv", index=False)
+    df.to_csv(PROC / "incidents.csv", index=False)
     print("\n", df.groupby("provider").agg(n=("title", "size"),
           first=("start", "min"), median_h=("duration_h", "median")))
 
@@ -206,7 +209,7 @@ for prov, q in {"CoreWeave": "coreweave", "Lambda": "lambda labs",
             print(f"FAIL HN {prov}: {e}")
         time.sleep(0.3)
 if hn:  # don't clobber a previous good pull when offline
-    pd.DataFrame(hn).drop_duplicates("url").to_csv("data/hn.csv", index=False)
+    pd.DataFrame(hn).drop_duplicates("url").to_csv(PROC / "hn.csv", index=False)
     save_csv("hn", hn)
 print(f"HN: {len(hn)} hits saved")
 

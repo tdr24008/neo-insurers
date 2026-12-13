@@ -1,4 +1,7 @@
-﻿__pycache__/
+__pycache__/
 *.pyc
 .venv/
 .env
+
+# local data snapshots
+data.zip
