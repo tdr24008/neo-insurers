@@ -1,0 +1,146 @@
+id,message,published_at,published_at_timezone,notify_subscribers,affected_resources
+6145411,Network engineers are performing an emergency upstream maintenance. Network connectivity may be unstable during this time period of 2AM UTC to 5AM UTC. ,2026-11-25T02:00:00.000Z,,True,[]
+6145646,Maintenance ended,2026-11-25T05:00:00.000Z,,True,[]
+6100193,Emergency updates are being applied to the servers. A scheduled maintenance notice will appear on your pod when maintenance is scheduled and occuring.,2026-11-16T21:00:00.000Z,,True,[]
+6112087,We are continuing to perform updates on the remaining servers as the majority of them have been completed.,2026-11-18T18:44:39.944Z,,True,[]
+6115207,Maintenance ended,2026-11-19T07:00:00.000Z,,True,[]
+6112212,"As part of our ongoing efforts to strengthen and improve our infrastructure, we will be performing an emergency maintenance at our CA-MTL-4 datacenter during the window outlined below.
+
+Maintenance Window
+Start: Wednesday, November 18th at 06:00 PM EST 
+End: Wednesday, November 18th at 10:00 PM EST 
+
+This maintenance is intended to enhance the performance and reliability of our internet services.
+
+We do not expect any service impact, and this notice is for informational purposes only. While every precaution is being taken to avoid interruptions, there may be brief periods of packet loss during the maintenance window.",2026-11-18T23:00:00.000Z,,True,[]
+6114044,Maintenance ended,2026-11-19T03:00:00.000Z,,True,[]
+6046272,Our datacenter partner has informed us that server relocation is taking the team longer than expected. We expect to have service fully restored by 7AM/CST on 11/7/2026,2026-11-06T23:01:00.000Z,,False,[]
+6048951,Maintenance ended,2026-11-07T15:01:00.000Z,,False,[]
+6018496,"Update - Our data center partner has indicated this is taking longer than planned. We have updated the window for the new timeline. 
+
+Maintenance Time : Friday, November 6, 2026.
+Central Time (CST, UTC−6): 05:00 – 09:00
+UTC: 11:00 – 15:00
+
+Scope: 
+As part of our data center expansion, US-IL-1 will undergo a four-hour planned maintenance window to safely relocate machines to a new data-hall on the campus. Please back up your active jobs before the downtime begins so you can resume operations seamlessly once power is restored.",2026-11-06T11:00:00.000Z,,True,[]
+6046260,Maintenance ended,2026-11-06T23:00:00.000Z,,True,[]
+6041986,We are experiencing network connectivity issues in EUR-IS-3. We are working to resolve it.,2026-11-05T17:40:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8546974"", ""status"": ""downtime""}]"
+6042734,Issue has been resolved and the network in EUR-IS-3 DC is operating normally.,2026-11-06T07:12:58.089Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8546974"", ""status"": ""resolved""}]"
+6036172,We are continuing to work on resolving the remaining machines in CA-MTL-1 DC.,2026-11-05T04:06:39.554Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8522861"", ""status"": ""resolved""}, {""status_page_resource_id"": ""8523436"", ""status"": ""degraded""}]"
+6041973,Issue has been resolved and CA-MTL-1 DC is operating normally.,2026-11-06T04:22:35.557Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8522861"", ""status"": ""resolved""}, {""status_page_resource_id"": ""8523436"", ""status"": ""resolved""}]"
+6026861,We are continuing to work on resolving the issue in CA-MTL-1 DC.,2026-11-04T02:57:04.963Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8522861"", ""status"": ""resolved""}, {""status_page_resource_id"": ""8523436"", ""status"": ""downtime""}]"
+6009150,We are experiencing an issue in CA-MTL-1 and EU-SE-1. We are working to resolve it.,2026-10-31T20:30:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8522861"", ""status"": ""downtime""}, {""status_page_resource_id"": ""8523436"", ""status"": ""downtime""}]"
+6018130,We are continuing to work on resolving the issue in CA-MTL-1 and EU-SE-1 DCs.,2026-11-02T17:34:28.721Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8522861"", ""status"": ""downtime""}, {""status_page_resource_id"": ""8523436"", ""status"": ""downtime""}]"
+6020179,"Issue has been resolved in EU-SE-1 DC and it is operating normally.
+
+We are continuing to work on CA-MTL-1 DC.",2026-11-03T03:04:00.063Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8522861"", ""status"": ""resolved""}, {""status_page_resource_id"": ""8523436"", ""status"": ""downtime""}]"
+6005628,"Planned Power Maintenance for EUR-IS-3 and EUR-IS-4
+
+Maintenance Time
+The maintenance will take place on Thursday, November 5, 2026 
+ Iceland Time (GMT/UTC): 06:00 – 17:40   
+
+
+To ensure the long-term safety, thermal stability, and electrical protection of customer GPU nodes, the data center building owner and the power company will perform critical preventative infrastructure maintenance on November 5, 2026. Customers should back up and save all active jobs beforehand so they can seamlessly resume work once services are systematically restored.
+
+Scope: Full-site power outage. All EUR-IS-3 and EUR-IS-4 devices will be shut down and taken offline during the maintenance window.
+",2026-11-05T06:00:00.000Z,,True,[]
+6039865,Maintenance ended,2026-11-05T18:00:00.000Z,,True,[]
+6005731,Maintenance ended,2026-10-31T00:00:00.000Z,,False,[]
+5996370,"As part of our ongoing efforts to strengthen and improve our infrastructure, we will be performing scheduled maintenance at our EU-SE-1 facility.
+
+**Maintenance Details**
+
+- **Date:** Friday, October 30
+- **Time:** 6:00 PM – 8:00 PM (EDT)
+- **Location:** EU-SE-1 Datacenter
+- **Expected Impact:** No impact expected; slight risk of brief packet loss
+
+**What to Expect**
+
+This maintenance is intended to enhance the overall performance and reliability of our internet services. We do not anticipate any service interruptions, and this notice is provided strictly for informational purposes. While our engineering team is taking every precaution to ensure a seamless process, you may experience brief periods of packet loss during the two-hour maintenance window.",2026-10-30T22:00:00.000Z,,False,[]
+5995322,"Please be advised that we will be performing a scheduled network upgrade on the edge firewalls at our US-CA-2 facility.
+
+Maintenance Details	
+Date	Thursday, October 29
+Time	1:00 PM – 2:00 PM (Pacific Time)
+Location	US-CA-2 Facility
+Expected Impact	Brief, intermittent network interruptions
+
+What to Expect:
+During this one-hour window, our engineering team will actively route traffic from our primary systems to backup devices to facilitate the upgrade. While this failover process is designed to be seamless, you may experience brief interruptions to network traffic as the transition occurs.
+
+No action is required on your part. We appreciate your patience as we work to improve our infrastructure.",2026-10-29T20:00:00.000Z,,True,[]
+6000619,Maintenance ended,2026-10-29T21:00:00.000Z,,True,[]
+5995831,Issue has been resolved and the network in US-KS-2 DC is operating normally.,2026-10-29T00:40:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8583499"", ""status"": ""resolved""}]"
+5995772,We are experiencing network connectivity issues in US-KS-2. We are working to resolve it.,2026-10-29T00:26:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8583499"", ""status"": ""downtime""}]"
+5995014,Issue has been resolved and the network in US-WA-1 DC is operating normally.,2026-10-28T20:11:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8546982"", ""status"": ""resolved""}]"
+5994514,We are experiencing network connectivity issues in US-WA-1. We are working to resolve it.,2026-10-28T17:40:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8546982"", ""status"": ""downtime""}]"
+5894867,"Network Engineers will be conducting preventative maintenance and software upgrades on the EU-FR-1 network infrastructure to maintain optimal performance and security.
+
+Maintenance window: 
+Tuesday, 10/27/2026, 15:00–16:00 CET / 14:00–15:00 UTC / 7:00–8:00 AM PDT
+
+During this time, outbound network traffic will be rerouted. Active external connections may temporarily drop, requiring applications to reconnect. No complete outages are expected, and internal network communication will not be impacted.
+
+Our team will monitor the systems closely throughout the process.",2026-10-27T14:00:06.000Z,,True,[]
+5987201,Maintenance ended,2026-10-27T15:00:00.000Z,,True,[]
+5972931,We are experiencing network connectivity issues in EUR-IS-3. We are working to resolve it.,2026-10-24T20:20:12.967Z,Eastern Time (US & Canada),True,"[{""status_page_resource_id"": ""8546974"", ""status"": ""downtime""}]"
+5972473,We are experiencing network connectivity issues in EUR-IS-3. We are working to resolve it.,2026-10-24T17:51:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8546974"", ""status"": ""downtime""}]"
+5972539,Issue has been resolved and the network in EUR-IS-3 DC is operating normally.,2026-10-24T18:18:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8546974"", ""status"": ""resolved""}]"
+5973416,Issue has been resolved and the network in EUR-IS-3 DC is operating normally.,2026-10-24T23:05:24.564Z,Eastern Time (US & Canada),True,"[{""status_page_resource_id"": ""8546974"", ""status"": ""resolved""}]"
+5973120,Maintenance ended,2026-10-24T21:30:00.000Z,,True,[]
+5953066,"Please be advised that scheduled network maintenance will take place during the following window. This maintenance involves two separate, independent activities grouped together to minimize the overall number of maintenance events.
+
+Maintenance Window
+PDT: October 24, 2026 | 11:30 AM – 2:30 PM
+IST: October 25, 2026 | 12:00 AM – 3:00 AM
+
+Scope: All machines in AP-IN region
+
+Planned Activities & Expected Impact
+1. DC Internet Traffic Optimization
+
+Impact: Users may experience minor network fluctuations, jitter, or latency for approximately 15 minutes during the maintenance window.
+
+2. Enable SHARP on UFM
+
+Impact: Running GPU jobs may be impacted or interrupted for up to 120 minutes during this activity.
+
+Unaffected Services: H100 accessibility and standard Ethernet/CPU workloads will remain fully operational and unaffected.
+
+User Action Required
+GPU Workloads: Please be aware that active GPU jobs may be interrupted during this maintenance window. In the event of a GPU workload failure or interruption, the affected job will need to be re-initiated by the respective user once the activity is complete.
+
+General Network: No action is required for the Internet Traffic Optimization, but please plan accordingly for the brief period of expected network latency.
+",2026-10-24T18:30:00.000Z,,True,[]
+5964411,We've resolved the issue and services are operating normally.,2026-10-23T00:25:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8579234"", ""status"": ""resolved""}]"
+5962656,We are experiencing an issue with S3 APIs. We are working to resolve it.,2026-10-22T21:01:44.987Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8579234"", ""status"": ""degraded""}]"
+5955543,Increased error rates on REST v2 API (api.runpod.io/v2). We are working on resolving it.,2026-10-21T21:14:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""3250697"", ""status"": ""degraded""}]"
+5955586,We've resolved the issue and services are operating normally.,2026-10-21T21:35:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""3250697"", ""status"": ""resolved""}]"
+5940711,We are performing proactive maintenance on the Runpod Secure Cloud fleet. This may disrupt user workloads as pods are restarted,2026-10-19T17:05:23.932Z,Pacific Time (US & Canada),False,"[{""status_page_resource_id"": ""8579234"", ""status"": ""degraded""}]"
+5949601,Systems are operating normally.,2026-10-21T07:14:10.605Z,Pacific Time (US & Canada),False,"[{""status_page_resource_id"": ""8579234"", ""status"": ""resolved""}]"
+5947227,Issue has been resolved and the network in EUR-IS-1 DC is operating normally.,2026-10-20T19:00:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8583512"", ""status"": ""resolved""}]"
+5946602,We are experiencing network connectivity issues in a portion of servers in EUR-IS-1. We are working to resolve it.,2026-10-20T17:36:30.327Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8583512"", ""status"": ""degraded""}]"
+5946927,We're experiencing network connectivity issues in EUR-IS-1.,2026-10-20T18:51:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8583512"", ""status"": ""downtime""}]"
+5894854,"Network Engineers will be conducting preventative maintenance and software upgrades on the EU-FR-1 network infrastructure to maintain optimal performance and security.
+
+Maintenance window: 
+Tuesday, 10/20/2026 at 15:00 CEST - 1600 CEST
+Tuesday, 10/20/2026, 13:00–14:00 (15:00–16:00 CEST) UTC
+
+During this time, outbound network traffic will be rerouted, which may cause brief fluctuations in latency. No complete outages are expected, and internal network communication will not be impacted.
+
+Our team will monitor the systems closely throughout the process.",2026-10-20T13:00:50.000Z,,True,[]
+5945733,Maintenance ended,2026-10-20T14:00:00.000Z,,True,[]
+5900301,We are experiencing Network Storage issue in EU-RO-1 DC. We are working to resolve it.,2026-10-11T00:27:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8546972"", ""status"": ""degraded""}]"
+5900559,Network storage issue in EU-RO-1 is resolved and operating normally.,2026-10-11T01:57:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8546972"", ""status"": ""resolved""}]"
+5896876,Maintenance ended,2026-10-10T02:00:00.000Z,,True,[]
+5894810,"Network Engineers have scheduled emergency maintenance on our upstream network infrastructure. Traffic will automatically reroute during this time, so we do not anticipate any interruptions to your services.
+
+Maintenance window: 10/09/2026 16:30 - 10/10/2026 02:00 UTC",2026-10-09T16:30:00.000Z,,True,[]
+5895360,We are experiencing Network Storage issue in US-CA-2 DC. We are working to resolve it.,2026-10-09T16:31:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8585029"", ""status"": ""downtime""}]"
+5895363,Network storage issue in US-CA-2 is resolved and operating normally.,2026-10-09T18:02:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8585029"", ""status"": ""resolved""}]"
+5886467,Network connectivity for some machines in US-CA-2 DC is degraded. We are working on resolving the issue.,2026-10-07T20:30:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8585029"", ""status"": ""degraded""}]"
+5886566,Issue has been resolved and the network in US-CA-2 DC is operating normally.,2026-10-07T21:01:00.000Z,Pacific Time (US & Canada),True,"[{""status_page_resource_id"": ""8585029"", ""status"": ""resolved""}]"

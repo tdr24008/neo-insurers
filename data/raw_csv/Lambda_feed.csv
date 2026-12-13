@@ -1,0 +1,161 @@
+title,link,published,updated,id,summary
+Maintenance: Networking maintenance in AUS01,https://status.lambda.com//incidents/01M9K94RVQ27BSRJVDZJBXPFDR,,2026-12-12T00:00:00.825Z,https://status.lambda.com//incidents/01M9K94RVQ27BSRJVDZJBXPFDR,"<b>Status: Complete (Fri, 11 Dec 2026 23:00:00 GMT - Sat, 12 Dec 2026 00:00:00 GMT)</b><br /><br />Maintenance has completed<br /><br /><b>Affected components</b>
+          <ul>
+          <li>Network (Operational)</li>
+          </ul>"
+Change outbound (egress) public IPs for AUS01 1cc nodes,https://status.lambda.com//incidents/01M9GX8DV7DSACD4R6K4296EV4,,2026-12-11T19:16:19.411Z,https://status.lambda.com//incidents/01M9GX8DV7DSACD4R6K4296EV4,"<b>Status: Resolved</b><br /><br />Changing this to the maintenance-type notification. It was mistakenly published as an incident.
+
+Best regards,
+
+Lambda Support"
+Networking maintenance in CMH01,https://status.lambda.com//incidents/01M8VPGFYBBFN7H3ZJFJKXH8QX,,2026-12-11T18:53:47.237Z,https://status.lambda.com//incidents/01M8VPGFYBBFN7H3ZJFJKXH8QX,"<b>Status: Resolved</b><br /><br />This maintenance was paused and will be rescheduled soon. The carrier maintenance was not completed during this maintenance window.
+Best regards,
+Lambda support"
+Enterprise Storage Upgrade SEA-01,https://status.lambda.com//incidents/01M9DWJK71VVJVDJ471PC2AM98,,2026-12-10T16:26:08.122Z,https://status.lambda.com//incidents/01M9DWJK71VVJVDJ471PC2AM98,"<b>Status: Resolved</b><br /><br />This maintenance is now complete. There was no impact recorded as part of this maintenance.
+Lambda Support"
+Update enterprise storage solution in DAL03,https://status.lambda.com//incidents/01M9B7G53622WG9K59K36GWC1X,,2026-12-09T17:04:16.942Z,https://status.lambda.com//incidents/01M9B7G53622WG9K59K36GWC1X,"<b>Status: Resolved</b><br /><br />This message is to inform that the maintenance in DAL03 is now complete.
+
+Best regards,
+Lambda Support"
+Storage Solution update DAL01,https://status.lambda.com//incidents/01M98G01DSVGWN35FYZET0JBVZ,,2026-12-08T16:20:54.218Z,https://status.lambda.com//incidents/01M98G01DSVGWN35FYZET0JBVZ,"<b>Status: Resolved</b><br /><br />This maintenance is complete, and no impact was recorded as a result. 
+Best regards,
+Lambda Support"
+Instance launches and terminations delayed in us-south-2 (Texas),https://status.lambda.com//incidents/01M8W5KAFD05YQZH7F6JY57ANX,,2026-12-02T22:58:26.077Z,https://status.lambda.com//incidents/01M8W5KAFD05YQZH7F6JY57ANX,"<b>Status: Resolved</b><br /><br />Severity Level: High
+
+This incident has been resolved. From about 15:30 UTC to 22:47 UTC on December 2, instance launches and terminations in us-south-2 (Texas) were delayed, and most instances launched in that window did not finish booting. To help the backlog clear, we briefly paused new launches in us-south-2 from 22:09 to 22:47 UTC.
+
+The backlog has now cleared, and launches in us-south-2 are working again. Instances that were stuck in “terminating” have finished terminating, so you don’t need to terminate them again. If an instance you launched during this window never became available, please terminate it and launch a new one. Other regions were not affected.
+
+If you still see a problem with an instance in us-south-2, please contact our support team.
+
+Thank you for your patience and understanding during this time."
+Egress network connectivity disruption in US-South-3 region,https://status.lambda.com//incidents/01M8PPA4SNQCMVHFNJTC50MJ54,,2026-12-02T15:14:49.263Z,https://status.lambda.com//incidents/01M8PPA4SNQCMVHFNJTC50MJ54,"<b>Status: Resolved</b><br /><br />Severity Level: High
+
+The incident has been resolved. Egress traffic is now working as expected.
+
+-----------------------------------------------------------------------------
+
+Again, in the event you’re unsure as to whether your service is still impacted by this, please open a support ticket and we’ll get back to you as soon as possible.
+
+• https://support.lambdalabs.com/hc/en-us/requests/new
+
+To be automatically notified when the status of this incident changes, please click on the “Subscribe to updates” button.<br /><br /><b>Affected components</b>
+          <ul>
+          <li>Network (Operational)</li>
+          </ul>"
+Update external routing in LAX01 datacenter,https://status.lambda.com//incidents/01M8PH9N4WAJQ53HM17KTVJQFD,,2026-11-30T16:33:02.202Z,https://status.lambda.com//incidents/01M8PH9N4WAJQ53HM17KTVJQFD,"<b>Status: Resolved</b><br /><br />Severity Level: [Low]
+
+This message is to inform you that the network maintenance has now concluded. There was no incident as a result of this maintenance. If you have any questions, please let us know.
+
+Best regards,
+Lambda Support"
+Power event impacting us-southeast-1 connectivity,https://status.lambda.com//incidents/01M7QGAQ7ZAP614BK0FGD2SACC,,2026-11-18T15:34:41.828Z,https://status.lambda.com//incidents/01M7QGAQ7ZAP614BK0FGD2SACC,"<b>Status: Resolved</b><br /><br />Severity Level: Medium
+
+Power has been restored to the affected equipment in us-southeast-1, and the facility work that caused the power event has been completed. Network connectivity and our cloud management services in this region have recovered, and our teams have confirmed that the underlying infrastructure is healthy.
+
+We are continuing to monitor while our data center provider finishes restoring full power redundancy.
+
+Thank you for your patience and understanding during this time.
+
+-----------------------------------------------------------------------------
+
+In the event you’re unsure as to whether your service is impacted by this incident, please open a support ticket. We’ll get back to you as soon as possible.
+
+https://support.lambdalabs.com/hc/en-us/requests/new
+To be automatically notified when the status of this incident changes, please click on the “Subscribe to updates” button."
+Service disruption in us-east-3,https://status.lambda.com//incidents/01M6VC93PC3QQRAGH6VJP63NSQ,,2026-11-07T17:26:49.348Z,https://status.lambda.com//incidents/01M6VC93PC3QQRAGH6VJP63NSQ,"<b>Status: Resolved</b><br /><br />Severity Level: Medium
+
+This incident has been resolved. Between approximately 15:31 and 16:27 UTC, a fault in network equipment in the us-east-3 region disrupted some connectivity to instances in the region.
+
+Our teams found the cause and applied a fix. Service has been fully restored, and we have monitored the region since then to confirm it is stable. We’re also working on follow-up actions to prevent this from happening again.
+
+We apologize for the disruption and thank you for your patience.
+
+---
+
+If you’re experiencing issues with your instances in us-east-3, please open a support ticket and we’ll get back to you as soon as possible.
+
+https://support.lambdalabs.com/hc/en-us/requests/new"
+lambda.ai Unreachable Due to DNS Issue,https://status.lambda.com//incidents/01M683W20M5EA4M9A6WKWXV1D1,,2026-10-31T07:07:23.145Z,https://status.lambda.com//incidents/01M683W20M5EA4M9A6WKWXV1D1,"<b>Status: Resolved</b><br /><br />Severity Level: [High]
+
+The incident has been resolved. lambda.ai: http://lambda.ai is now working as expected.
+
+-----------------------------------------------------------------------------
+
+Again, in the event you’re unsure as to whether your service is still impacted by this, please open a support ticket and we’ll get back to you as soon as possible.
+
+
+• https://support.lambdalabs.com/hc/en-us/requests/new
+
+To be automatically notified when the status of this incident changes, please click on the “Subscribe to updates” button.<br /><br /><b>Affected components</b>
+          <ul>
+          <li>Website (Operational)</li>
+          </ul>"
+Degraded instance launches and terminations in us-east-3,https://status.lambda.com//incidents/01M62CFPW6DPS2B15FNQGZJWKA,,2026-10-28T16:40:00.000Z,https://status.lambda.com//incidents/01M62CFPW6DPS2B15FNQGZJWKA,"<b>Status: Resolved</b><br /><br />Severity Level: [Low]
+
+Our public cloud experienced a network configuration issue in Lambda Cloud. 
+
+ 
+
+Region:US-EAST-3
+
+Impact: October 28, 2026
+
+Start: 15:40 UTC
+
+End: 16:50 UTC
+
+Duration: 1 hour 10 minutes
+
+During that time, users may have seen fewer instances available to launch in us-east-3, and instance termination requests that were accepted but not completed.
+
+Running instances were not affected, and we have successfully repaired the issue. We're continuing to monitor. If you were affected or have questions, please contact Lambda Support.
+
+-----------------------------------------------------------------------------
+
+Again, in the event you’re unsure as to whether your service is still impacted by this, please open a support ticket and we’ll get back to you as soon as possible.
+
+• https://support.lambdalabs.com/hc/en-us/requests/new
+
+To be automatically notified when the status of this incident changes, please click on the “Subscribe to updates” button."
+Experiencing issues with instance launches/terminations in us-west-1,https://status.lambda.com//incidents/01M4RPTF8C51YFFA36T7R6QBBW,,2026-10-12T21:39:46.604Z,https://status.lambda.com//incidents/01M4RPTF8C51YFFA36T7R6QBBW,"<b>Status: Resolved</b><br /><br />Severity Level: High
+
+Instance launches and terminations in us-west-1 are now operational.  Thank you for your patience and understanding during this time.
+
+
+
+-----------------------------------------------------------------------------
+
+In the event you’re unsure as to whether your service is impacted by this incident, please open a support ticket. We’ll get back to you as soon as possible.
+
+
+• https://support.lambdalabs.com/hc/en-us/requests/new
+
+To be automatically notified when the status of this incident changes, please click on the “Subscribe to updates” button."
+US-SOUTH-2 Scheduled Maintenance,https://status.lambda.com//incidents/01M46M564X4P5QJY6PQSSF5ME2,,2026-10-05T20:34:23.607Z,https://status.lambda.com//incidents/01M46M564X4P5QJY6PQSSF5ME2,"<b>Status: Resolved</b><br /><br />The us-south-2 power maintenance is now complete.
+
+-----------------------------------------------------------------------------
+
+Again, in the event you’re unsure as to whether your service is still impacted by this, please open a support ticket and we’ll get back to you as soon as possible.
+
+
+• https://support.lambdalabs.com/hc/en-us/requests/new
+
+To be automatically notified when the status of this incident changes, please click on the “Subscribe to updates” button."
+"US-SOUTH-3 Region Resources Not Visible on Dashboard, Impacting Launches and Terminations",https://status.lambda.com//incidents/01M383F6H4SVRBDYWEEJJ9M8W6,,2026-09-23T23:48:04.378Z,https://status.lambda.com//incidents/01M383F6H4SVRBDYWEEJJ9M8W6,"<b>Status: Resolved</b><br /><br />Severity Level: High
+
+The incident has been resolved. us-south-3 services are now working as expected.
+
+-----------------------------------------------------------------------------
+
+Again, in the event you’re unsure as to whether your service is still impacted by this, please open a support ticket and we’ll get back to you as soon as possible.
+
+
+• https://support.lambdalabs.com/hc/en-us/requests/new
+
+To be automatically notified when the status of this incident changes, please click on the “Subscribe to updates” button.<br /><br /><b>Affected components</b>
+          <ul>
+          <li>Network (Operational)</li>
+<li>Virtual Machines (Operational)</li>
+<li>Cloud API (Operational)</li>
+          </ul>"

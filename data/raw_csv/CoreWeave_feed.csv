@@ -1,0 +1,11 @@
+title,link,id,published,kind,n_updates
+Scheduled CoreWeave Storage Maintenance - US-EAST-13A,https://status.io/pages/maintenance/5e126e998f2f032e1f8f0f4b/6b11f2b29ba7a003d8573b36,6b11f2b29ba7a003d8573b36,"Sat, 12 Dec 2026 02:00:01 GMT",maintenance,3
+Storage Connectivity Incident,https://status.io/pages/incident/5e126e998f2f032e1f8f0f4b/6b1c5d48f0f21f03d1a79707,6b1c5d48f0f21f03d1a79707,"Sat, 12 Dec 2026 00:28:23 GMT",incident,5
+Coreweave Scheduled Cooling System Maintenance - US-EAST-02A,https://status.io/pages/maintenance/5e126e998f2f032e1f8f0f4b/6af5d00d98270d0e8d184181,6af5d00d98270d0e8d184181,"Fri, 11 Dec 2026 21:00:07 GMT",maintenance,3
+Scheduled CoreWeave Power Maintenance - US-EAST-18A,https://status.io/pages/maintenance/5e126e998f2f032e1f8f0f4b/6b168ed97c6f9803d937ec73,6b168ed97c6f9803d937ec73,"Fri, 11 Dec 2026 21:00:03 GMT",maintenance,3
+CAIOS is in degraded state in US-EAST-03A,https://status.io/pages/incident/5e126e998f2f032e1f8f0f4b/6b1be4050ab37a03d949ced9,6b1be4050ab37a03d949ced9,"Fri, 11 Dec 2026 12:56:52 GMT",incident,2
+US-EAST-12B – Management network connectivity issue,https://status.io/pages/incident/5e126e998f2f032e1f8f0f4b/6b1b686d0ab37a03d949ce7d,6b1b686d0ab37a03d949ce7d,"Fri, 11 Dec 2026 04:19:11 GMT",incident,2
+"Scheduled Managed Grafana log query maintenance - US-EAST-03, US-WEST-09, EU-SOUTH-03",https://status.io/pages/maintenance/5e126e998f2f032e1f8f0f4b/6b1844e514fc7103d34700e6,6b1844e514fc7103d34700e6,"Thu, 10 Dec 2026 16:45:13 GMT",maintenance,3
+Scheduled CoreWeave Maintenance - US-EAST-03,https://status.io/pages/maintenance/5e126e998f2f032e1f8f0f4b/6afe27f852776f26eedb6bf6,6afe27f852776f26eedb6bf6,"Tue, 08 Dec 2026 21:36:36 GMT",maintenance,3
+SAML Disruption,https://status.io/pages/incident/5e126e998f2f032e1f8f0f4b/6b0f06d9189aa003dad871a0,6b0f06d9189aa003dad871a0,"Thu, 03 Dec 2026 20:16:32 GMT",incident,2
+Service disruption affecting GPU nodes in US-EAST-15A,https://status.io/pages/incident/5e126e998f2f032e1f8f0f4b/6b08342c032bd50b9c017ea3,6b08342c032bd50b9c017ea3,"Thu, 03 Dec 2026 19:45:18 GMT",incident,10
