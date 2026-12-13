@@ -16,8 +16,10 @@ traces to a source with a fetch timestamp, or to a stated assumption.
 
 | Path | What it is |
 |---|---|
-| `app/app.py` | Streamlit demo: region picker, covenant slider, the number, backtest, incident table |
-| `app/model.py` | The model — Gamma-Poisson frequency with pooling, lognormal durations, NumPy Monte Carlo, SLA credit tiers, incident replay |
+| `app/app.py` | Page 1 — the covenant pricer: region picker, covenant slider, the number, backtest, incident table |
+| `app/pages/1_The_event.py` | Page 2 — the October 2026 us-east2 facility failure: 79 h, critical, its ten verbatim status updates, and what the SLA credit did and did not cover |
+| `app/pages/2_Price_the_cover.py` | Page 3 — prices a parametric outage cover on one region off the same posterior: pure and technical premium, rate on line, TVaR(99%), backtest, market benchmarks |
+| `app/model.py` | The model — Gamma-Poisson frequency with pooling, lognormal durations, NumPy Monte Carlo, SLA credit tiers, incident replay, and parametric cover pricing |
 | `pipeline/get_data.py` | Pulls status pages, Atom/RSS feeds, Better Stack history and Hacker News into `data/` |
 | `experiments/explore.py` | Part 1 exploration: coverage, frequency, severity, scope, crowd signal |
 | `experiments/PLAN.md` | The build plan the work followed (plans A–D and the decision gate) |
@@ -34,7 +36,7 @@ pip install -r requirements.txt
 python pipeline/get_data.py        # refresh data/ from source (optional — data is committed)
 python experiments/explore.py      # exploration tables, writes data/explore/*.csv
 python app/model.py                # per-provider fit + backtest, printed
-streamlit run app/app.py           # the demo
+streamlit run app/app.py           # the demo (all three pages)
 ```
 
 Scripts resolve paths from the repo root, so they can be run from anywhere.
@@ -57,3 +59,16 @@ from ~1 to ~17 months. See `experiments/FINDINGS.md` for the per-provider table.
 - Announced maintenance is excluded from downtime, as CoreWeave's SLA terms do.
 - The Hacker News cross-check found no overlap with official incidents, so no under-reporting
   correction is applied.
+
+## Market benchmarks for the cover pricing
+
+The premium on page 3 is built from the model, then sanity-checked against public reporting on
+live products: [Parametrix](https://techcrunch.com/2023/04/21/cloud-outage-insurance/) writes
+cloud-downtime cover at $10k–$500k a year for $100k–$5m limits on a one-hour waiting period and
+[placed the first LLM downtime cover in November 2026](https://www.theinsurer.com/ti/news/exclusive-parametrix-places-llm-downtime-cover-and-working-on-performance-2026-11-23/);
+AIG launched a two-hour-waiting-period parametric cloud outage endorsement in 2026
+([Insurance Business](https://www.insurancebusinessmag.com/us/news/breaking-news/microsoft-email-teams-goes-out-globally-puts-cloud-concentration-risk-back-on-brokers-radar-597217.aspx));
+conventional business interruption waits 6–12 hours, contingent BI 24–72. Pricing convention —
+rate on line cannot fall below the probability of trigger, and catastrophe risk loads commonly
+run 1.6–2.3× expected loss — from
+[hyperexponential's parametric pricing guide](https://www.hyperexponential.com/lob-pricing-factors/parametric).
