@@ -3,6 +3,8 @@
 fit(inc)                -> per-provider posterior params
 simulate(params, prov)  -> monthly uptime draws + breach probabilities
 replay(inc, prov)       -> actual monthly uptime implied by the incidents (backtest / Plan C)
+cover_losses(pp, ...)   -> simulated payouts of a parametric downtime cover
+price(losses, ...)      -> pure premium, technical premium and rate on line for that cover
 """
 from pathlib import Path
 
@@ -88,8 +90,8 @@ def fit(inc):
     return out, prior
 
 
-def simulate(pp, thresholds=(0.999, 0.995, 0.99), S=2000, M=500, months=12, seed=0):
-    """S posterior draws of lambda, M simulated months each."""
+def downtime(pp, S=2000, M=500, seed=0):
+    """S posterior draws of lambda x M simulated months: weighted downtime hours, shape (S, M)."""
     rng = np.random.default_rng(seed)
     lam = rng.gamma(pp["alpha"], 1 / pp["beta"], S)
     N = rng.poisson(lam[:, None], (S, M))
@@ -98,7 +100,13 @@ def simulate(pp, thresholds=(0.999, 0.995, 0.99), S=2000, M=500, months=12, seed
     w = rng.choice(pp["weights"], tot)
     month_id = np.repeat(np.arange(S * M), N.ravel())
     down = np.bincount(month_id, weights=dur * w, minlength=S * M).reshape(S, M)
-    U = 1 - np.minimum(down, MONTH_H) / MONTH_H
+    return np.minimum(down, MONTH_H), lam
+
+
+def simulate(pp, thresholds=(0.999, 0.995, 0.99), S=2000, M=500, months=12, seed=0):
+    """S posterior draws of lambda, M simulated months each."""
+    down, lam = downtime(pp, S, M, seed)
+    U = 1 - down / MONTH_H
     res = {"uptime": U, "lambda": lam}
     for t in thresholds:
         p = (U < t).mean(axis=1)                          # monthly breach prob per draw
@@ -135,6 +143,61 @@ def replay(inc, provider, sub=None):
     days = np.array([m.days_in_month for m in months])
     return pd.DataFrame({"weighted_down_h": down.round(2),
                          "uptime": (1 - np.minimum(down.values, days * 24) / (days * 24)).round(5)})
+
+
+# ------------------------------------------------- parametric downtime cover (Plan A+)
+def cover_losses(pp, rate, waiting_h=2.0, limit_month=None, limit_year=None,
+                 months=12, S=2000, M=504, seed=1):
+    """Payouts of a parametric outage cover, simulated on the same posterior as simulate().
+
+    Trigger: weighted downtime in a calendar month above `waiting_h` hours. Real cloud
+             downtime policies use a waiting period of 1 h (Parametrix) to 2 h (AIG's 2026
+             endorsement), against 6-12 h for conventional business interruption.
+    Payout:  `rate` per hour of downtime beyond the waiting period -- the insured nominates
+             the hourly rate -- capped at `limit_month` per month and `limit_year` for the
+             policy year.
+    Returns the aggregate payout per simulated policy year plus the monthly detail.
+    """
+    M = max(M // months, 1) * months
+    down, _ = downtime(pp, S, M, seed)
+    pay = np.clip(down - waiting_h, 0.0, None) * rate
+    if limit_month:
+        pay = np.minimum(pay, limit_month)
+    yr = pay.reshape(-1, months)
+    agg = yr.sum(axis=1)
+    if limit_year:
+        agg = np.minimum(agg, limit_year)
+    return dict(annual=agg, monthly=pay.ravel(), down_h=down.ravel(),
+                p_month=float((pay > 0).mean()),
+                p_year=float((yr > 0).any(axis=1).mean()),
+                paid_months=float((yr > 0).sum(axis=1).mean()))
+
+
+def price(losses, limit_year, load=0.25, expense=0.25):
+    """Technical premium for a simulated loss distribution, by the standard-deviation principle.
+
+    premium = (E[L] + load x sd[L]) / (1 - expense);  rate on line = premium / annual limit.
+    The pure premium E[L] is the floor; `load` buys the volatility, `expense` the cost of
+    writing it. TVaR(99%) is the capital the tail asks for.
+    """
+    el, sd = float(losses.mean()), float(losses.std())
+    q99 = float(np.quantile(losses, 0.99))
+    tail = losses[losses >= q99]
+    tech = (el + load * sd) / (1 - expense)
+    return dict(expected=el, sd=sd, q99=q99, tvar99=float(tail.mean()) if len(tail) else q99,
+                risk_load=load * sd, expense=tech * expense, technical=tech,
+                rol=tech / limit_year if limit_year else float("nan"),
+                multiple=tech / el if el > 0 else float("nan"))
+
+
+def cover_backtest(rp, rate, waiting_h=2.0, limit_month=None, limit_year=None, months=12):
+    """What that cover would have paid on the real replayed months (rp from replay())."""
+    pay = np.clip(rp["weighted_down_h"].to_numpy() - waiting_h, 0.0, None) * rate
+    if limit_month:
+        pay = np.minimum(pay, limit_month)
+    out = rp.assign(payout=pay)
+    last = out.tail(months)["payout"].sum()
+    return out, min(last, limit_year) if limit_year else last
 
 
 if __name__ == "__main__":
